@@ -6,7 +6,7 @@
 
 | 기록 | 분야 | 작성 기간 | 엔진 |
 |:-:|:-:|:-:|:-:|
-| **22편** | 5개 | 2026.09.24 ~ 11.18 | Unity 6 · URP · C# |
+| **26편** | 5개 | 2026.09.24 ~ 11.28 | Unity 6 · URP · C# |
 
 모든 글은 **배경 → 문제 → 해결 과정 → 결과 / 배운 점** 순서로 정리했습니다.
 
@@ -44,28 +44,32 @@
 | [성장이 "보이는" 재미를 다른 방식으로 풀어낸 아티팩트 진화 시스템](entries/artifact-evolution-system.md) | 26.09.25 | `게임 설계` `시스템 구현` |
 | [세이브 파일 하나가 깨졌을 뿐인데, 멀쩡한 캐릭터가 통째로 사라졌다](entries/skillmanager-corrupted-save-cascade-failure.md) | 26.11.18 | `저장 시스템` `디버깅` |
 
-### 렌더링 · 최적화 (3)
+### 렌더링 · 최적화 (5)
 
 | 글 | 날짜 | 태그 |
 |---|:-:|---|
+| [셰이더를 전부 갈아엎었는데, 범인은 설정 체크박스 하나였다](entries/grabpass-graphics-jobs-wild-goose-chase.md) | 26.11.27 | `빌드` `렌더링` `디버깅` |
+| [빌드에서만 사라진 피격 이펙트와 타격음 — 범인은 하나인데 증상은 둘이었다](entries/build-only-hitflash-silent-exception.md) | 26.11.25 | `빌드` `셰이더` `디버깅` |
 | [몬스터 버그를 막으려고 복제한 재질이, 최적화할 때 발목을 잡았다](entries/monster-material-sharing-optimization.md) | 26.11.13 | `렌더링` `최적화` `GPU 인스턴싱` |
 | [렌더러를 의심하고, 카메라를 의심했는데 — 진짜 범인은 태그 한 줄이었다](entries/napalm-decal-urp-rendering-path-tag.md) | 26.11.13 | `URP` `셰이더` `디버깅` |
 | ["아웃라인"이라는 이름의 함정 — 그리고 몬스터 여러 마리가 재질 하나를 나눠 쓰면 생기는 일](entries/monster-outline-shared-material-bug.md) | 26.09.30 | `셰이더` `렌더링` `디버깅` |
 
-### 게임플레이 · 애니메이션 · 오디오 (5)
+### 게임플레이 · 애니메이션 · 오디오 (6)
 
 | 글 | 날짜 | 태그 |
 |---|:-:|---|
+| [일시정지했는데 왜 계속 맞고 있었을까 — 안전해 보이던 플래그 하나의 구멍](entries/result-screen-trigger-damage-leak.md) | 26.11.28 | `물리` `디버깅` `게임플레이` |
 | [보스를 때리는 타이밍에 따라 영원히 멈춰버리는 버그](entries/draug-attack-animation-event-timing.md) | 26.11.11 | `애니메이션` `트러블슈팅` |
 | ["맞았는데 소리가 안 나요" — 범인은 하나가 아니라 둘이었다](entries/hit-sound-voice-stealing-and-mixer-ducking.md) | 26.10.14 | `오디오` `디버깅` |
 | ["몬스터가 밀려요" — 물리 버그를 한참 파다가, 사실은 전혀 다른 곳에 있었다](entries/lingering-attack-indicator-mistaken-for-push.md) | 26.09.30 | `디버깅` `게임플레이` |
 | [보스가 하늘로 계속 떠오르던 버그 — 상태는 "끝났다"는데 왜 계속 움직였을까](entries/boss-airborne-velocity-feedback-loop.md) | 26.09.25 | `물리` `디버깅` |
 | ["이동속도용" 변수 하나가 스킬 지속시간까지 바꿔버린 이유](entries/attack-move-speed-animator-speed-bug.md) | 26.09.25 | `애니메이션` `트러블슈팅` |
 
-### UI (6)
+### UI (7)
 
 | 글 | 날짜 | 태그 |
 |---|:-:|---|
+| [ESC와 레벨업 카드가 서로 몰래 시간을 되돌리고 있었다](entries/pause-levelup-timescale-race.md) | 26.11.26 | `UI` `동시성` `디버깅` |
 | [분명히 막아뒀는데 왜 계속 끊길까 — 호버 애니메이션과 슬라이드 애니메이션의 자리싸움](entries/levelup-card-hover-slide-conflict.md) | 26.11.03 | `UI` `애니메이션` `트러블슈팅` |
 | [ESC를 눌러도 안 닫히던 설정 창 — 범인은 하나가 아니라 셋이었다](entries/settings-panel-pause-menu-layered-bugs.md) | 26.10.23 | `UI` `트러블슈팅` |
 | [카드가 두 겹으로 떴다 — 서로의 존재를 몰랐던 두 개의 리워드 UI](entries/levelup-blessing-card-overlap.md) | 26.10.14 | `UI` `디버깅` `동시성` |
